@@ -7,16 +7,16 @@ Desgined to be as simple as possible in order to afford intuitive interactions.
 Converted into an angular directive for your convenience :)
 
 ## Demo
-Click <a href="https://rawgit.com/g1eb/angular-datetime-inputs/master/" target="_blank">here</a> for a live demo.
+Click <a href="https://g1eb.github.io/angular-datetime-inputs/" target="_blank">here</a> for a live demo.
 
 ### Date input
-[<img src="https://raw.githubusercontent.com/g1eb/angular-datetime-inputs/master/images/date.png" alt="Angular directive datetime input - date input" width="300px">](https://rawgit.com/g1eb/angular-datetime-inputs/master/)
+[<img src="images/date.png" alt="Angular directive datetime input - date input" width="300px">](https://g1eb.github.io/angular-datetime-inputs/)
 
 ### Time input
-[<img src="https://raw.githubusercontent.com/g1eb/angular-datetime-inputs/master/images/time.png" alt="Angular directive datetime input - time input" width="300px">](https://rawgit.com/g1eb/angular-datetime-inputs/master/)
+[<img src="images/time.png" alt="Angular directive datetime input - time input" width="300px">](https://g1eb.github.io/angular-datetime-inputs/)
 
 ### Datetime input
-[<img src="https://raw.githubusercontent.com/g1eb/angular-datetime-inputs/master/images/datetime.png" alt="Angular directive datetime input - datetime input" width="300px">](https://rawgit.com/g1eb/angular-datetime-inputs/master/)
+[<img src="images/datetime.png" alt="Angular directive datetime input - datetime input" width="300px">](https://g1eb.github.io/angular-datetime-inputs/)
 
 ## Install
 
